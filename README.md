@@ -50,7 +50,7 @@ Highlighted opportunities for improving inventory management
 
 ## 📂 Files Included
 
-data_cleaning.py / notebook
+Retail Sales Performance Analysis.ipynb / notebook
 
 dashboard.xlsx
 
